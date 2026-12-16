@@ -196,6 +196,12 @@ the routines run; the brain is rebuilt every night from my notes. The page itsel
 nothing, so it's safe to look at from my phone on holiday, and if the dashboard died tomorrow I'd
 lose nothing, every fact still sits in a file I own.
 
+> **Where did I leave off?** [Try the free four-file project](https://automationorbit.com/ai-os/maps-vs-builder/?utm_source=github&utm_medium=referral&utm_campaign=aios&utm_content=maps_screen_choice)
+> and find the next step for the launch. Then choose **Starter** in the video to see
+> how I open the same file from my project map. You can build your own screen below
+> or get my editable dashboard with Builder ($15/month). You can keep using the
+> version you download if you cancel.
+
 ```text
 Build me a tiny local dashboard, standard library only, no framework,
 no build step. It should:
